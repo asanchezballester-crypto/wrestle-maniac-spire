@@ -20,7 +20,7 @@ export const ENEMIES = Object.freeze({
       gorilla_press: { name: 'Gorilla Press', intent: 'attack', stun: 4, momentum: 20 },
     },
     ai: { cycle: ['bear_hug', 'flex', 'gorilla_press'], start: 'random' },
-    art: { skin: '#8d5a3b', hair: '#111', hairStyle: 'bald', beard: true, trunks: '#264653', accent: '#2a9d8f', boots: '#111', build: 'big' },
+    art: { skin: '#8d5a3b', hair: '#111', hairStyle: 'bald', beard: true, trunks: '#264653', accent: '#2a9d8f', boots: '#111', build: 'big', size: 1.3 },
   },
   pixel: {
     id: 'pixel', name: 'Pixel Vega', nickname: 'El Cometa', archetype: 'HIGH FLYER',

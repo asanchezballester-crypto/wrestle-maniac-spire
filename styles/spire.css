@@ -46,7 +46,7 @@
 
 /* ---------- jugador ---------- */
 .player-side { position: absolute; left: max(4%, calc(50% - 520px)); bottom: 6%; width: 270px; display: flex; flex-direction: column; align-items: center; z-index: 3; }
-.fighter { position: relative; width: clamp(120px, 11vw, 175px); transition: transform .3s, filter .3s; }
+.fighter { position: relative; width: calc(clamp(120px, 11vw, 175px) * var(--size, 1)); transition: transform .3s, filter .3s; }
 .fighter .w-body { animation: idle 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
 .fighter.enemy .w-body { transform: scaleX(-1); animation-name: idle-flip; }
 .fighter.lunge-r { animation: lungeR .5s cubic-bezier(.3, 1.6, .5, 1); }
@@ -74,7 +74,7 @@
 .enemy-side { position: absolute; right: max(3%, calc(50% - 560px)); bottom: 6%; display: flex; gap: 22px; align-items: flex-end; z-index: 3; }
 .foe { position: relative; width: 240px; display: flex; flex-direction: column; align-items: center; border-radius: 16px; transition: transform .2s, filter .2s; }
 .enemy-side[style*="--n:2"] .foe { width: 210px; }
-.foe .fighter { width: clamp(110px, 10vw, 165px); }
+.foe .fighter { width: calc(clamp(110px, 10vw, 165px) * var(--size, 1)); }
 .foe-panel { width: 100%; margin-top: 6px; padding: 8px 10px; border-radius: 12px; background: var(--panel); border: 1px solid var(--panel-edge); border-right: 4px solid var(--enemy); }
 .foe.acting .foe-panel { border-color: var(--gold); }
 .foe.pinned { filter: grayscale(.8) brightness(.6); }

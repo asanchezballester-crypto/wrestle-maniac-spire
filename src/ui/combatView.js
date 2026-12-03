@@ -13,6 +13,9 @@ import { sfx } from './sfx.js';
 import { ITEMS } from '../data/items.js';
 import { TipManager } from './tips.js';
 
+// Tamaño relativo en el ring (def.art.size, 1 por defecto): los gigantes se ven más grandes.
+const sizeVar = (def) => (def.art?.size ? ` style="--size:${def.art.size}"` : '');
+
 const PIN_END = ['pinEscape', 'pinfall'];
 const pct = (x) => `${Math.round(x * 100)}%`;
 
@@ -67,14 +70,14 @@ export class CombatView {
         <div class="ring-wrap">${ringSprite()}</div>
         <div class="player-side">
           <div class="chain-meter ${['cadena', 'impulso', 'trampa'].includes(c.player.def.comboType) ? '' : 'hidden'}" title="${esc(COMBO_INFO[c.player.def.comboType]?.desc ?? '')}"></div>
-          <div class="fighter player"><div class="w-body">${wrestlerSprite(c.player.def)}</div></div>
+          <div class="fighter player"${sizeVar(c.player.def)}><div class="w-body">${wrestlerSprite(c.player.def)}</div></div>
           <div class="player-panel"></div>
         </div>
         <div class="enemy-side" style="--n:${c.enemies.length}">
           ${c.enemies.map((e) => `
             <div class="foe" data-enemy="${e.uid}">
               <div class="foe-intent"></div>
-              <div class="fighter enemy"><div class="w-body">${wrestlerSprite(e.def)}</div></div>
+              <div class="fighter enemy"${sizeVar(e.def)}><div class="w-body">${wrestlerSprite(e.def)}</div></div>
               <div class="foe-panel"></div>
             </div>`).join('')}
         </div>
