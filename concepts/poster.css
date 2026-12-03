@@ -1,0 +1,38 @@
+/* Póster de lucha refinado: se apoya en estilos.css (.c-comic) y añade figuras con pose y el elenco. */
+#poster { max-width: 1200px; margin: 0 auto; padding: 20px; display: grid; gap: 28px; }
+.picker a { color: #f2c12e; }
+
+/* Figuras: desajuste de imprenta (una copia en rojo y otra en azul ligeramente desplazadas). */
+.fig.poster { display: block; width: 100%; overflow: visible;
+  filter: drop-shadow(2px 1px 0 rgba(215, 38, 61, .45)) drop-shadow(-1px 1px 0 rgba(27, 79, 191, .35)); }
+
+/* Escena: figuras más grandes y con líneas de acción detrás. */
+.c-comic .you, .c-comic .foe { bottom: 25%; }
+.c-comic .fig-wrap { position: relative; width: 66%; }
+.c-comic .fig-wrap::before { content: ''; position: absolute; inset: -6% -14% 6%; z-index: -1; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(21, 16, 18, .22) 0 2.5deg, transparent 2.5deg 11deg);
+  mask-image: radial-gradient(circle, transparent 28%, #000 32%, transparent 70%); }
+.c-comic .you .fig-wrap { animation: posterBounce .9s steps(2) infinite; }
+.c-comic .foe .fig-wrap { animation: posterFlex 1.4s steps(2) infinite; }
+@keyframes posterBounce { 50% { translate: 0 -2.5%; } }
+@keyframes posterFlex { 50% { scale: -1.04 1.03; } }
+.c-comic .fig-wrap.flip { transform: none; scale: -1 1; }
+
+/* Elenco en cromos. */
+.roster h2 { margin: 0 0 14px; font-family: 'Bowlby One SC', sans-serif; font-weight: 400; color: #f2c12e; letter-spacing: 1px; text-shadow: 3px 3px 0 #d7263d; }
+.roster .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.cromo { position: relative; padding: 10px 10px 12px; background: #f3e4c4; border: 4px solid #151012; box-shadow: 6px 6px 0 #151012; transform: rotate(var(--r));
+  transition: transform .2s; color: #151012; }
+.cromo-fig { background:
+  radial-gradient(circle, rgba(21, 16, 18, .14) 1px, transparent 1.4px) 0 0 / 6px 6px,
+  repeating-conic-gradient(from 0deg at 50% 60%, rgba(215, 38, 61, .2) 0 6deg, transparent 6deg 14deg), #f7ecd4; border: 3px solid #151012; }
+.cromo.rival .cromo-fig { background:
+  radial-gradient(circle, rgba(21, 16, 18, .14) 1px, transparent 1.4px) 0 0 / 6px 6px,
+  repeating-conic-gradient(from 0deg at 50% 60%, rgba(27, 79, 191, .2) 0 6deg, transparent 6deg 14deg), #eef0f7; }
+.cromo:hover { transform: rotate(0) translateY(-6px) scale(1.04); z-index: 2; }
+.cromo-fig { position: relative; height: 190px; display: grid; place-items: end center; overflow: hidden; }
+.cromo-fig .fig { width: 78%; }
+.cromo.rival .cromo-fig .fig { transform: scaleX(-1); }
+.cromo-name { position: relative; margin-top: 8px; font-family: 'Bowlby One SC', sans-serif; font-size: 1rem; line-height: 1.05; text-transform: uppercase; }
+.cromo-tag { display: inline-block; margin-top: 4px; padding: 1px 8px; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: .72rem; letter-spacing: 1px; color: #fff; background: #d7263d; border: 2px solid #151012; }
+.cromo.rival .cromo-tag { background: #1b4fbf; }

@@ -1,0 +1,71 @@
+/* ============ Tema «póster de lucha»: pantallas de la gira ============ */
+.run-screen.poster-theme > :not(.p-bg):not(.modal-layer) { position: relative; z-index: 2; }
+.run-screen.poster-theme > .p-bg { position: absolute; z-index: 0; }
+
+/* ---------- Barra superior ---------- */
+.poster-theme .run-bar { background: var(--ink); color: var(--paper2); border-bottom: 4px solid var(--ink); box-shadow: 0 5px 0 var(--p-red); backdrop-filter: none; }
+.poster-theme .rb-who b { font-family: var(--p-title); font-weight: 400; color: var(--p-yel); text-transform: uppercase; }
+.poster-theme .rb-who small { color: #d9cdb4; }
+.poster-theme .portrait { border: 4px solid var(--paper2); border-radius: 50%; background: radial-gradient(circle, rgba(0, 0, 0, .25) 1px, transparent 1.5px) 0 0 / 5px 5px, var(--p-yel); overflow: hidden; }
+.poster-theme .portrait .wrestler-svg { width: 100%; height: 100%; filter: none; }
+.poster-theme .stat { border: 3px solid var(--paper2); border-radius: 0; background: var(--paper2); color: var(--ink); font-weight: 700; }
+.poster-theme .stat.gold b { color: #9a6a00; }
+.poster-theme .stat.injury { background: #ffd1d7; color: var(--ink); border-color: var(--paper2); }
+.poster-theme .stat.hype { background: #ffe1c2; color: var(--ink); border-color: var(--paper2); }
+.poster-theme button.stat:hover { border-color: var(--p-yel); }
+.poster-theme .relic-chip { border: 3px solid var(--paper2); background: var(--p-yel); }
+.poster-theme .rb-relics .muted { color: #d9cdb4; }
+.poster-theme .item-chip { border: 3px solid var(--paper2); border-radius: 50%; background: var(--p-blue); }
+.poster-theme .item-chip.empty { background: transparent; border-style: dashed; color: #d9cdb4; }
+.poster-theme .run-bar .icon-btn { width: 36px; height: 36px; border-radius: 50%; border: 3px solid var(--paper2); background: var(--p-yel); color: var(--ink); }
+
+/* ---------- Paneles ---------- */
+.poster-theme .panel { background: var(--paper2); color: var(--ink); border: 4px solid var(--ink); border-radius: 0; backdrop-filter: none; box-shadow: 10px 10px 0 var(--ink); }
+.poster-theme .node-panel { animation: pSlam .35s steps(3); }
+.poster-theme .panel h2 { font-family: var(--p-title); color: var(--p-red); text-transform: uppercase; }
+.poster-theme .panel h3 { font-family: var(--p-title); font-weight: 400; color: var(--ink); text-transform: uppercase; }
+.poster-theme .muted { color: var(--p-muted); }
+.poster-theme .np-icon { width: 78px; height: 78px; flex: 0 0 auto; display: grid; place-items: center; font-size: 2.5rem; border-radius: 50%; border: 4px solid var(--ink);
+  background: var(--p-yel); box-shadow: 5px 5px 0 var(--ink); animation: pWiggle 1.4s steps(2) infinite; }
+@keyframes pWiggle { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+.poster-theme .reward-lines .warn { color: var(--p-red); } .poster-theme .reward-lines .ok { color: #2f8a46; }
+.poster-theme .reward.act-complete { box-shadow: 10px 10px 0 var(--ink), 0 0 0 6px var(--p-yel); }
+
+/* ---------- Mapa: tablero impreso con fichas ---------- */
+.poster-theme .map-scroll { border: 4px solid var(--ink); border-radius: 0; box-shadow: 8px 8px 0 var(--ink);
+  background: radial-gradient(circle, rgba(21, 16, 18, .14) 1px, transparent 1.5px) 0 0 / 8px 8px, #f7ecd4; }
+.poster-theme .map-lines line { stroke: rgba(21, 16, 18, .35); stroke-width: 5; stroke-dasharray: 2 12; stroke-linecap: round; }
+.poster-theme .map-lines line.taken { stroke: var(--p-red); stroke-dasharray: none; stroke-width: 7; }
+.poster-theme .map-lines line.open { stroke: var(--ink); stroke-dasharray: 2 12; stroke-width: 7; }
+.poster-theme .map-node { width: 62px; height: 62px; border: 4px solid var(--ink); background: #fff; box-shadow: 4px 4px 0 var(--ink); }
+.poster-theme .map-node.locked { filter: grayscale(.8) opacity(.6); }
+.poster-theme .map-node.visited { filter: none; background: #e9dcc0; border-color: var(--ink); }
+.poster-theme .map-node.current { background: var(--p-red); box-shadow: 4px 4px 0 var(--ink), 0 0 0 5px var(--p-yel); }
+.poster-theme .map-node.available { background: var(--p-yel); animation: pToken .8s steps(2) infinite; }
+@keyframes pToken { 50% { transform: translateY(-6px); box-shadow: 4px 10px 0 var(--ink); } }
+.poster-theme .map-node.available:hover { transform: scale(1.18) rotate(-6deg); animation-play-state: paused; }
+.poster-theme .map-node.elite:not(.locked) { border-color: var(--ink); }
+.poster-theme .map-node.elite:not(.locked):not(.available) { background: #ffd0b0; }
+.poster-theme .map-node.boss { width: 116px; height: 116px; border: 5px solid var(--ink); background: radial-gradient(circle, rgba(0, 0, 0, .3) 1px, transparent 1.5px) 0 0 / 6px 6px, var(--p-red);
+  box-shadow: 6px 6px 0 var(--ink); }
+.poster-theme .map-node.boss.available { background: radial-gradient(circle, rgba(0, 0, 0, .3) 1px, transparent 1.5px) 0 0 / 6px 6px, var(--p-yel); }
+.poster-theme .mn-boss { font-family: var(--p-title); color: var(--paper2); background: var(--ink); padding: 2px 10px; margin-top: 12px; transform: rotate(-3deg); }
+.poster-theme .map-legend li span { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; border: 3px solid var(--ink); background: #fff; box-shadow: 2px 2px 0 var(--ink); }
+
+/* ---------- Recompensas, tienda, eventos y servicios ---------- */
+.poster-theme .relic-reward, .poster-theme .shop-relic, .poster-theme .shop-service, .poster-theme .choice, .poster-theme .option {
+  border: 4px solid var(--ink); border-radius: 0; background: #fff; color: var(--ink); box-shadow: 5px 5px 0 var(--ink); }
+.poster-theme .relic-reward:hover:not(:disabled), .poster-theme .choice:hover:not(:disabled), .poster-theme .option:hover:not(:disabled) { transform: translate(-2px, -2px) rotate(-.8deg); box-shadow: 7px 7px 0 var(--ink); border-color: var(--ink); }
+.poster-theme .choice.picked { background: var(--p-yel); }
+.poster-theme .item-reward { background: #dde8ff; }
+.poster-theme .rr-icon { border: 3px solid var(--ink); background: var(--p-yel); box-shadow: 3px 3px 0 var(--ink); }
+.poster-theme .rr-cta { font-family: var(--p-title); font-weight: 400; color: var(--p-red); text-transform: uppercase; }
+.poster-theme .price { font-family: var(--p-title); font-weight: 400; border: 3px solid var(--ink); border-radius: 0; background: var(--p-yel); color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+.poster-theme .price.poor { background: #cfc5b3; color: var(--p-muted); }
+.poster-theme .option b { font-family: var(--p-title); text-transform: uppercase; }
+.poster-theme .choice small, .poster-theme .option small, .poster-theme .shop-relic small, .poster-theme .shop-service small { color: var(--p-muted); }
+.poster-theme .event-art { display: inline-grid; place-items: center; width: 110px; height: 110px; border-radius: 50%; border: 5px solid var(--ink); background: var(--p-yel); box-shadow: 6px 6px 0 var(--ink); animation: pWiggle 1.4s steps(2) infinite; }
+.poster-theme .pick:hover { transform: translateY(-10px) scale(1.05) rotate(-2deg); }
+.poster-theme .end-fig { width: 180px; animation: pBob .9s steps(1) infinite; transform-origin: 50% 95%; }
+.poster-theme .end .belt { font-size: 3rem; animation: pWiggle 1s steps(2) infinite; }
+.poster-theme .unlock { color: var(--p-red); }
