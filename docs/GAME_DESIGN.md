@@ -19,6 +19,14 @@ Deckbuilder roguelike de wrestling **inspirado en Slay the Spire**, con identida
 - **Agotar:** algunos finishers quitan una carta de escape de la pila del rival para siempre.
 - Victoria: todos los rivales cubiertos. Derrota: te cubren.
 
+## Drama: vender el golpe y la cuenta como decisión
+
+- **Vender el golpe:** las cartas STUN se pueden jugar por 1 de energía. Dan +8 Heat, no rompen la Cadena y salen del combate. Duque no vende: se queja al árbitro (+3 Heat, −2 Sospecha).
+- **Remontada:** cada STUN vendido suma un punto. Al tercero salta el «hulk-up»: +2 energía, robas 2 y +15 Heat.
+- **La cuenta se anima carta a carta (ONE… TWO… THREE…).** Si el rival saca un escape en la tercera carta de tu cobertura, puedes **sujetarle la pierna** (25 Heat): se descarta el escape y se revela otra carta.
+- **Último aliento:** si te cuentan tres sin escape, puedes pagar 30 Heat para robar una carta más; si es un escape, sales «a la de 2,9».
+- Una sujeción y un último aliento por cuenta. El Heat es a la vez recurso de ataque y seguro para las cuentas.
+
 ## La Cadena (Kid Maniac, «striker»)
 
 - Cada **Golpe** suma +1 a la Cadena del turno.

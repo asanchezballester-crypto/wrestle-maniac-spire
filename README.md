@@ -1,6 +1,6 @@
 # WRESTLE MANIAC · Spire
 
-Deckbuilder roguelike de wrestling **inspirado en Slay the Spire**, con identidad propia gracias a la **cobertura (PIN)** y a los **tipos de combo de cada luchador**. Ver [DESIGN.md](DESIGN.md) para los pilares de diseño.
+Deckbuilder roguelike de wrestling **inspirado en Slay the Spire**, con identidad propia gracias a la **cobertura (PIN)** y a los **tipos de combo de cada luchador**. Ver [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md) para los pilares de diseño.
 
 El proyecto anterior (duelo simétrico, «demasiado juego de lucha») está en `C:\Users\foxky\Wrestle Maniac`, en stand-by.
 
