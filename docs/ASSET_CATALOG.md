@@ -60,7 +60,7 @@ Todas siguen el [Style Lock](ART_DIRECTION.md).
 | `martillo_rojo` | Martillo Rojo | TAG TEAM |  | `assets/wrestlers/martillo_rojo.png` | ⬜ Pendiente |
 | `martillo_azul` | Martillo Azul | TAG TEAM |  | `assets/wrestlers/martillo_azul.png` | ⬜ Pendiente |
 | `butcher` | Butcher Bones | HARDCORE |  | `assets/wrestlers/butcher.png` | ⬜ Pendiente |
-| `vile` | Count Vincent Vile | HEEL | 👑 | `assets/wrestlers/vile.png` | ⬜ Pendiente |
+| `vile` | Count Vincent Vile | HEEL | 👑 | `assets/wrestlers/vile.png` | ✅ Terminada |
 | `venom` | Lady Venom | TÉCNICA |  | `assets/wrestlers/venom.png` | ⬜ Pendiente |
 | `rocco` | Rocco «El Toro» | BRAWLER |  | `assets/wrestlers/rocco.png` | ⬜ Pendiente |
 | `sargento` | Sargento Hierro | MILITAR |  | `assets/wrestlers/sargento.png` | ⬜ Pendiente |

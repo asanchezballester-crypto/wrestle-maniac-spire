@@ -8,6 +8,7 @@ const ART = {
   icaro: { src: 'assets/wrestlers/icaro.png', w: 1024, h: 1536, head: [520, 40, 320] },
   duque: { src: 'assets/wrestlers/duque.png', w: 1024, h: 1536, head: [355, 0, 270] },
   brutus: { src: 'assets/wrestlers/brutus.png', w: 1024, h: 1536, head: [340, 0, 280] },
+  vile: { src: 'assets/wrestlers/vile.png', w: 1024, h: 1536, head: [325, 0, 290] },
 };
 
 function artSVG(art, cls, viewBox) {
