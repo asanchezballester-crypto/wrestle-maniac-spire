@@ -1,12 +1,25 @@
-// Figuras y escenario del juego (estilo «póster de lucha»): envoltorios de la ilustración de poster.js.
 import { posterFigure, posterPortrait, posterReferee, posterRing, posterBackdrop } from './poster.js';
 
-/** Figura de un luchador o rival a partir de su definición (usa su estilo o arquetipo para la pose). */
-export const wrestlerSprite = (def, cls = '') => posterFigure(def, { cls });
+// Arte definitivo (PNG con transparencia, ver docs/ASSET_CATALOG.md). Quien no tenga imagen
+// sigue usando la figura SVG de póster. `head` = [x, y, lado] del recuadro del retrato, en píxeles.
+const ART = {
+  kid_maniac: { src: 'assets/wrestlers/kid_maniac.png', w: 1024, h: 1536, head: [370, 20, 290] },
+};
+
+function artSVG(art, cls, viewBox) {
+  return `<svg viewBox="${viewBox}" class="wrestler-svg poster art-img ${cls}" aria-hidden="true">
+    <image href="${art.src}" width="${art.w}" height="${art.h}"/></svg>`;
+}
+
+export const wrestlerSprite = (def, cls = '') => {
+  const art = ART[def.id];
+  return art ? artSVG(art, cls, `0 0 ${art.w} ${art.h}`) : posterFigure(def, { cls });
+};
+export const portraitSprite = (def) => {
+  const art = ART[def.id];
+  return art ? artSVG(art, 'portrait-svg', art.head.slice(0, 2).concat(art.head[2], art.head[2]).join(' ')) : posterPortrait(def);
+};
 export const ringSprite = () => posterRing();
-export const portraitSprite = (def) => posterPortrait(def);
 export const refereeSprite = () => posterReferee();
 export const arenaBackdrop = () => posterBackdrop();
-
-/** Compatibilidad: ya no hay sprites que pintar. */
 export function paintPixels() {}

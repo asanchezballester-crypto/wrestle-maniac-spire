@@ -125,6 +125,8 @@ Mapa por filas con combates, élites, eventos, tienda, entrenamiento (mejoras «
 
 Estética de **póster de lucha de los 80-90**: tinta gruesa, trama de puntos, papel crema y paleta de imprenta (rojo, azul, mostaza), con las fuentes Bowlby One SC y Oswald. Las figuras se dibujan en `src/ui/poster.js` a partir de articulaciones y cada luchador adopta una pose según su estilo o arquetipo: guardia de boxeador, doble bíceps, agachado para saltar, brazos cruzados (heels), posición de lucha y matón. Las hojas de estilo del tema son `styles/poster-menu.css`, `poster-game.css` y `poster-run.css`. Las pruebas de concepto de estilo están en `concepts/` (servidas en /concepts/estilos.html y /concepts/poster.html).
 
+**Arte definitivo.** Las ilustraciones finales siguen [docs/ART_DIRECTION.md](docs/ART_DIRECTION.md) y se registran en [docs/ASSET_CATALOG.md](docs/ASSET_CATALOG.md). Para meter una: `node tools/cutout.cjs <imagen> assets/wrestlers/<id>.png`, abre http://localhost:5182/ (quita el fondo blanco y guarda el PNG) y añade el ID al mapa `ART` de `src/ui/figures.js` con el recuadro de la cabeza para el retrato. Quien no tenga imagen sigue usando su figura SVG.
+
 ## Arquitectura
 
 ```
