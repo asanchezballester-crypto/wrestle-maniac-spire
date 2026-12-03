@@ -54,7 +54,7 @@ Todas siguen el [Style Lock](ART_DIRECTION.md).
 
 | ID | Nombre | Arquetipo | Jefe | Archivo | Estado |
 | --- | --- | --- | --- | --- | --- |
-| `brutus` | Brutus Malone | POWERHOUSE |  | `assets/wrestlers/brutus.png` | ⬜ Pendiente |
+| `brutus` | Brutus Malone | POWERHOUSE |  | `assets/wrestlers/brutus.png` | ✅ Terminada |
 | `pixel` | Pixel Vega | HIGH FLYER |  | `assets/wrestlers/pixel.png` | ⬜ Pendiente |
 | `profesor` | El Profesor | TÉCNICO |  | `assets/wrestlers/profesor.png` | ⬜ Pendiente |
 | `martillo_rojo` | Martillo Rojo | TAG TEAM |  | `assets/wrestlers/martillo_rojo.png` | ⬜ Pendiente |
