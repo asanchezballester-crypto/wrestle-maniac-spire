@@ -5,6 +5,7 @@ import { posterFigure, posterPortrait, posterReferee, posterRing, posterBackdrop
 const ART = {
   kid_maniac: { src: 'assets/wrestlers/kid_maniac.png', w: 1024, h: 1536, head: [370, 20, 290] },
   titan: { src: 'assets/wrestlers/titan.png', w: 1024, h: 1536, head: [385, 15, 260] },
+  icaro: { src: 'assets/wrestlers/icaro.png', w: 1024, h: 1536, head: [520, 40, 320] },
 };
 
 function artSVG(art, cls, viewBox) {
