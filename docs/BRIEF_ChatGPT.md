@@ -88,22 +88,22 @@ Expresiones: apretando los dientes, rugiendo, sonrisa chulesca, concentrado, son
 - **Lady Venom** "La Serpiente" — técnica, verde, niebla venenosa.
 - **Rocco «El Toro»** — brawler con cresta y barba, rojo y naranja, embiste.
 - **Butcher Bones** "Sin Dolor" (élite) — hardcore con cresta, cicatrices, silla y mesa.
+- **Sargento Hierro** "El Instructor" (élite) — militar, verde oliva.
+- **Los Reyes del Ring** (Rey de Oro y Rey de Plata, élite) — pareja dorada/plateada, corona.
 - **Count Vincent Vile** "El Conde" (jefe) — heel vampírico con capa morada y mánager.
+- **Goliat** "La Bestia" (jefe alternativo) — monstruo calvo, cicatrices, negro y rojo.
 
-**Acto 2 – Liga Nacional**
-- **Sargento Hierro** "El Instructor" — militar, verde oliva.
-- **Los Reyes del Ring** (Rey de Oro y Rey de Plata) — pareja dorada/plateada, corona.
+**Acto 2 – Liga Nacional** (repite rivales del acto 1 y añade)
 - **Los Enmascarados** (Máscara Roja, Azul y Dorada) — trío pequeño y rapidísimo.
 - **Doctor Dolor** "El Cirujano" — heel de bata blanca, bisturí y anestesia.
-- **Kenji Sombra** "El Ninja" — enmascarado negro con rojo, humo y shuriken.
-- **Big Mama Jones** "La Matriarca" — powerhouse, fucsia y rosa.
-- **Goliat** "La Bestia" (jefe alternativo) — monstruo calvo, cicatrices, negro y rojo.
 - **Magnus Kraus** "El Káiser" (jefe) — técnico rubio, negro y rojo, capa negra, suplex alemán.
 
-**Acto 3 – Campeonato Mundial**
+**Acto 3 – Campeonato Mundial** (añade)
+- **Kenji Sombra** "El Ninja" — enmascarado negro con rojo, humo y shuriken.
+- **Big Mama Jones** "La Matriarca" — powerhouse, fucsia y rosa.
 - **Iron Mike Steel** "El Hombre de Hierro" — resistencia, gris acero, barba.
-- **La Parca** "La Muerte del Ring" — hardcore, máscara de calavera blanca, capa negra, guadaña.
-- **Los Mercenarios** (Lobo y Cuervo) — pareja militar/oscura.
+- **La Parca** "La Muerte del Ring" (élite) — hardcore, máscara de calavera blanca, capa negra, guadaña.
+- **Los Mercenarios** (Lobo y Cuervo, élite) — pareja militar/oscura.
 - **Rex Royale** "El Campeón Mundial" (jefe final) — rubio, mallas doradas, capa roja, cinturón de campeón.
 
 Además: **el árbitro** (camisa a rayas blancas y negras), presente en cada cuenta.
