@@ -4,6 +4,7 @@ import { posterFigure, posterPortrait, posterReferee, posterRing, posterBackdrop
 // sigue usando la figura SVG de póster. `head` = [x, y, lado] del recuadro del retrato, en píxeles.
 const ART = {
   kid_maniac: { src: 'assets/wrestlers/kid_maniac.png', w: 1024, h: 1536, head: [370, 20, 290] },
+  titan: { src: 'assets/wrestlers/titan.png', w: 1024, h: 1536, head: [385, 15, 260] },
 };
 
 function artSVG(art, cls, viewBox) {

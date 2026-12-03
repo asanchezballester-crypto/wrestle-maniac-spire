@@ -46,7 +46,7 @@ Todas siguen el [Style Lock](ART_DIRECTION.md).
 | ID | Nombre | Estilo | Archivo | Estado |
 | --- | --- | --- | --- | --- |
 | `kid_maniac` | Kid Maniac | STRIKER | `assets/wrestlers/kid_maniac.png` | ✅ Terminada (referencia) |
-| `titan` | Titán Ortega | POWERHOUSE | `assets/wrestlers/titan.png` | ⬜ Pendiente |
+| `titan` | Titán Ortega | POWERHOUSE | `assets/wrestlers/titan.png` | ✅ Terminada |
 | `icaro` | Ícaro Ruiz | HIGH FLYER | `assets/wrestlers/icaro.png` | ⬜ Pendiente |
 | `duque` | Duque Malatesta | HEEL | `assets/wrestlers/duque.png` | ⬜ Pendiente |
 
